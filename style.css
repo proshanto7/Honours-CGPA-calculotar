@@ -1,0 +1,83 @@
+.subjectList {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin-top: 20px;
+  display: block;
+}
+
+.title {
+  font-size: 24px;
+  color: red;
+  margin-bottom: 20px;
+}
+
+.subjectList .subject {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.subjectList label {
+  font-weight: bold;
+  margin-right: 8px;
+}
+#calculateBtn {
+  width: 100%;
+  display: block;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #28a745;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.5s;
+  margin-top: 20px;
+}
+#calculateBtn:hover {
+  background-color: #218838;
+}
+
+.result {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin-top: 20px;
+  display: none;
+}
+.result h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+.result h3 {
+  font-size: 24px;
+  margin-bottom: 16px;
+ 
+}
+.result button {
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.5s;
+}
+.result button:hover {
+  background-color: #0056b3;
+}
